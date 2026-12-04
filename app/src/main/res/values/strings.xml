@@ -1,0 +1,135 @@
+
+<resources>
+
+    <!-- 1. APP INFORMATION -->
+    <string name="app_name">SmartBudget</string>
+
+    <!-- 2. HOME DASHBOARD -->
+    <string name="home_greeting">Welcome to SmartBudget</string>
+    <string name="home_subtitle">Your spending at a glance</string>
+    <string name="home_remaining">Remaining Budget</string>
+    <string name="home_total_budget">Total Budget</string>
+    <string name="home_amount_spent">Amount Spent</string>
+    <string name="home_spending_progress">Spending Progress</string>
+    <string name="home_no_data">Calculate your budget to see your overview.</string>
+    <string name="home_open_calculator">Open Calculator</string>
+    <string name="home_view_history">View History</string>
+    <string name="home_on_track">You are on track!</string>
+    <string name="home_warning">Careful! You may exceed your budget.</string>
+    <string name="home_over_budget">You have exceeded your budget.</string>
+    <string name="home_not_calculated">Not calculated yet</string>
+    <string name="home_progress_format">%1$d%% of your budget used</string>
+    <string name="home_money_format">RM %1$.2f</string>
+
+    <!-- 3. CALCULATOR SCREEN -->
+    <string name="calculator_title">Budget Calculator</string>
+    <string name="planner_subtitle">Enter your spending details below</string>
+    <string name="remaining_budget">Remaining Budget</string>
+    <string name="daily_limit">Daily Spending Limit</string>
+    <string name="projected_spending">Projected Final Spending</string>
+    <string name="share_result">Share Result</string>
+    <string name="share_chooser_title">Share your budget summary</string>
+    <string name="share_not_available">Please calculate your budget first.</string>
+
+    <string name="share_summary_format">SmartBudget - Budget Summary
+
+Total Budget: RM %1$.2f
+Amount Spent: RM %2$.2f
+Remaining Budget: RM %3$.2f
+Daily Spending Limit: RM %4$.2f
+Projected Final Spending: RM %5$.2f
+
+Budget Status: %6$s</string>
+
+    <!-- Input Labels -->
+    <string name="total_budget">Total Budget</string>
+    <string name="amount_spent">Amount Already Spent</string>
+    <string name="daily_spending">Average Daily Spending</string>
+    <string name="days_remaining">Days Remaining</string>
+
+    <!-- Input Hints -->
+    <string name="hint_budget">Enter your total budget (RM)</string>
+    <string name="hint_spent">Enter amount spent (RM)</string>
+    <string name="hint_daily">Enter average daily spending (RM)</string>
+
+    <!-- Calculator Buttons -->
+    <string name="calculate_budget">Calculate My Budget</string>
+    <string name="reset_calculator">Reset Calculator</string>
+
+    <!-- Calculator Results -->
+    <string name="summary_title">Budget Overview</string>
+    <string name="remaining_budget_result">RM %1$.2f</string>
+    <string name="daily_limit_result">RM %1$.2f per day</string>
+    <string name="projected_spending_result">RM %1$.2f</string>
+
+    <!-- Calculator Status -->
+    <string name="status_not_calculated">Budget Status: Not calculated</string>
+    <string name="status_over_budget">Budget Status: Already Over Budget</string>
+    <string name="status_warning">Budget Status: Spending May Exceed Budget</string>
+    <string name="status_on_track">Budget Status: On Track</string>
+
+    <!-- Spending Warning -->
+    <string name="warning_icon">!</string>
+    <string name="spent_warning">Spending is above your total budget.</string>
+    <string name="error_invalid_amount">Please enter valid amounts. Budget must be above RM 0.</string>
+
+    <!-- 4. HISTORY SCREEN -->
+    <string name="history_title">Calculation History</string>
+    <string name="history_subtitle">Review your previous budget calculations</string>
+    <string name="history_empty">No calculation history yet.</string>
+
+    <!-- History Details -->
+    <string name="history_budget">Total Budget: RM %1$.2f</string>
+    <string name="history_spent">Amount Spent: RM %1$.2f</string>
+    <string name="history_remaining">Remaining Budget: RM %1$.2f</string>
+    <string name="history_daily">Average Daily Spending: RM %1$.2f</string>
+    <string name="history_days">Days Remaining: %1$d</string>
+    <string name="history_date">Date: %1$s</string>
+    <string name="history_date_pattern">dd MMM yyyy, hh:mm a</string>
+
+    <!-- History Actions -->
+    <string name="clear_history">Clear History</string>
+    <string name="clear_history_title">Clear History</string>
+    <string name="clear_history_message">Are you sure you want to delete all saved calculations?</string>
+    <string name="confirm_clear">Clear</string>
+    <string name="cancel">Cancel</string>
+    <string name="history_cleared">History cleared successfully</string>
+
+    <!-- 5. ABOUT SCREEN -->
+    <string name="about_title">About SmartBudget</string>
+    <string name="about_intro_heading">About SmartBudget</string>
+    <string name="about_description">SmartBudget helps users manage their personal finances and monitor their spending.</string>
+    <string name="about_features_title">App Features</string>
+    <string name="about_features">• Calculate remaining budget\n• Set daily spending limits\n• Project final spending\n• Track previous calculations\n• Monitor budget status</string>
+    <string name="about_purpose_title">Purpose of SmartBudget</string>
+    <string name="about_purpose">The purpose of SmartBudget is to help users develop better spending habits, manage their budgets, and avoid overspending.</string>
+
+    <!-- STUDENT INFORMATION -->
+    <string name="about_student_info">Student Information</string>
+    <string name="student_name_label">Student Name</string>
+    <string name="student_number_label">Student Number</string>
+    <string name="student_group_label">Group</string>
+    <string name="student_programme_label">Programme Code</string>
+
+    <string name="student_name">Danish Irwan Bin Mohd Azrul</string>
+    <string name="student_number">2025241482</string>
+    <string name="student_group">CS2703B2</string>
+    <string name="student_programme">CS270</string>
+
+    <!-- GITHUB -->
+    <string name="about_github_title">GitHub Repository</string>
+    <string name="about_github_url" translatable="false">https://github.com/DanIrw/SmartBudget</string>
+
+    <!-- COPYRIGHT -->
+    <string name="about_copyright">© 2026 SmartBudget. All rights reserved.</string>
+
+    <!-- 6. BOTTOM NAVIGATION -->
+    <string name="nav_home">Home</string>
+    <string name="nav_calculator">Calculator</string>
+    <string name="nav_about">About</string>
+    <string name="symbol_home">⌂</string>
+    <string name="symbol_calculator">▦</string>
+    <string name="symbol_about">ⓘ</string>
+
+</resources>
+
